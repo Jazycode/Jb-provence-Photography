@@ -17,6 +17,7 @@ window.GALLERIES = {
     subtitle: "La beauté du vivant, saisie naturellement.",
     folder: "assets/images/galeries/animalier/",
     photos: [
+      { src: "golden-retriever-course-feuilles-automne.jpg", alt: "Golden retriever crème courant vers l’objectif, gueule ouverte, dans les feuilles d’automne", caption: "Animalier · La joie de courir" },
       { src: "golden-retriever-automne.jpg", alt: "Golden retriever crème assis dans l’herbe, cadré à travers les feuilles d’automne", caption: "Animalier · Lumière d’automne" },
       { src: "border-collie.jpg", alt: "Border collie noir et blanc dans l’herbe", caption: "Animalier · Portrait canin" },
       { src: "border-collie-yeux.jpg", alt: "Gros plan d’un border collie aux yeux vairons, langue tirée", caption: "Animalier · Le regard" },
